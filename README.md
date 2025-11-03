@@ -1,3 +1,5 @@
+![alt text](image.png "Logo Title Text 1")
+
 Problems to be fixed in V1 of the board
 Oscillator RS is in the wrong location
 
